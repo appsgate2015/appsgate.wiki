@@ -14,6 +14,7 @@ KNX is a industrial large scale protocol that requires a ready to use infrastruc
 
 #### Required Bundles
 
+* Apache Commons IO, depency library [download](http://central.maven.org/maven2/commons-io/commons-io/2.4/commons-io-2.4.jar)
 * Filebased discovery, as KNX is a static infrastructure, thus no discovery exists for those devices. In order to bypass this protocol limitation a file can be deployed to represent the discovery [download](http://repository.ow2.org/nexus/service/local/repositories/snapshots/content/org/ow2/chameleon/fuchsia/discovery/org.ow2.chameleon.fuchsia.discovery.filebased/0.0.3-SNAPSHOT/org.ow2.chameleon.fuchsia.discovery.filebased-0.0.3-20140804.093233-27.jar)
 * KNX Base file, base interfaces for KNX support [download](http://repository.ow2.org/nexus/service/local/repositories/snapshots/content/org/ow2/chameleon/fuchsia/base/knx/org.ow2.chameleon.fuchsia.base.knx.calimero/0.0.3-SNAPSHOT/org.ow2.chameleon.fuchsia.base.knx.calimero-0.0.3-20140804.093137-7.jar)
 * KNX importer, responsible for creating a proxy to access the KNX device [download](http://repository.ow2.org/nexus/service/local/repositories/snapshots/content/org/ow2/chameleon/fuchsia/importer/org.ow2.chameleon.fuchsia.importer.knx/0.0.3-SNAPSHOT/org.ow2.chameleon.fuchsia.importer.knx-0.0.3-20140804.093214-7.jar)
