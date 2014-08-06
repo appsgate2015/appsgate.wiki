@@ -38,6 +38,25 @@ nodejs: v0.6.19
 httpserver: 0.1.0
 mongo: db version v2.1.1-pre-
 ```
+#### Issues and workaround
 
+##### mDNS not available by default
 
+Install mDNS
+```
+sudo apt-get install libnss-mdns
+```
 
+##### Certificate issue with NPM
+
+Update version of _npm_
+
+```
+npm update npm -g
+npm install npm -g --ca=""
+```
+
+###### Proper link for nodejs is not created
+```
+ln -s /usr/bin/nodejs /usr/bin/
+```
