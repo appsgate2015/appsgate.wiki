@@ -31,6 +31,7 @@ In order to simplify the **Appsgatebox** access, a mDNS (old Bonjour) is used in
 * NodeJs
 
 #### Current working versions: 
+
 ```
 java: 1.7.0_40
 npm: 1.3.26
@@ -38,11 +39,13 @@ nodejs: v0.6.19
 httpserver: 0.1.0
 mongo: db version v2.1.1-pre-
 ```
+
 #### Issues and workaround
 
 ##### mDNS not available by default
 
 Install mDNS
+
 ```
 sudo apt-get install libnss-mdns
 ```
@@ -57,6 +60,9 @@ npm install npm -g --ca=""
 ```
 
 ###### Proper link for nodejs is not created
+
+Create manually a link in **/usr/bin**, its important that this link is created in this directory so the link is available for the _daemon_ Appsgate.
+
 ```
 ln -s /usr/bin/nodejs /usr/bin/
 ```
