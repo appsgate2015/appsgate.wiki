@@ -1,4 +1,4 @@
-Appsgatebox is a ready to use platform, in which database, Appsgate CHMI and Appsgate APP.
+Appsgatebox is a ready to use platform, in which database, Appsgate CHMI and Appsgate APP are installed. Besides they are started automatically as soon as the appsgatebox is turned on.
 
 Their respective addresses are:
 
