@@ -22,6 +22,7 @@ In order to simplify the **Appsgatebox** access, a mDNS (old Bonjour) is used in
 
 ## Building **Appsgateboxes**
 
+The actual scripts used are stored in the repository [HERE](https://github.com/appsgate2015/appsgate/tree/master/distributions/felix.config.base/src/main/resources/conf/daemon)
 ### Raspberry Pi
 
 #### Dependencies
