@@ -12,7 +12,7 @@ Their respective addresses are:
 
 The **Appsgatebox** name is published in the network in order not to use IP to access it. 
 
-The naming convention is appsgatebox<NUMBER>.local. The _<NUMBER>_ is an incremental identifier for each **Appsgatebox**, the last used _<NUMBER>_ value is 02. 
+The naming convention is appsgatebox<NUMBER>.local. The _<NUMBER>_ is an incremental identifier for each **Appsgatebox**, the last used _<NUMBER>_ value is **02**. 
 
 Thus, suppose we plugged the Appsgatebox named **appsgatebox02** on the network and we want to access it, we have to access the URL http://appsgatebox02.local:8181
  
