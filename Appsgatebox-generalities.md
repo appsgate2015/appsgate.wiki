@@ -61,7 +61,7 @@ npm install npm -g --ca=""
 
 ###### Proper link for nodejs is not created
 
-Create manually a link in **/usr/bin**, its important that this link is created in this directory so the link is available for the _daemon_ Appsgate.
+Create manually a link in **/usr/bin**, it is important that this link is created in this directory so the link is available for the _daemon_ Appsgate.
 
 ```
 ln -s /usr/bin/nodejs /usr/bin/
