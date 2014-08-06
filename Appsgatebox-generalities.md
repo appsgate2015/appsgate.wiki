@@ -22,7 +22,7 @@ In order to simplify the **Appsgatebox** access, a mDNS (old Bonjour) is used in
 
 ## Building **Appsgateboxes**
 
-### Raspiberry Pi
+### Raspberry Pi
 
 #### Dependencies
 
