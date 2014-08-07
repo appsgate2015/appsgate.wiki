@@ -26,7 +26,7 @@ At this point, as the KNX support is experimental, it is not integrated in the d
 
 ##### Device deployment file
 
-Deployment files representing devices from _Domus_ are stored in the appsgate repository [here](https://github.com/appsgate2015/appsgate/tree/master/sources/appsgate-project/integrated-technologies/KNX4Appsgate/KNXSwitchAdapter/src/main/resources/domus-devices)
+Deployment files representing devices from _Domus_ are stored in the appsgate repository [here](https://github.com/appsgate2015/appsgate/tree/master/sources/appsgate-project/integrated-technologies/KNX4Appsgate/KNXSwitchAdapter/src/main/resources/domus-devices). Those files must be copied into a **Felix** folder. This folder located at _FELIX_HOME/load/import_ is created and maintained by **Fuchsia**. Once the files are deployed **Fuchsia** will obtain a connection to the device, as long as the information given in the file are correct and the device is available, **Fuchsia** will create and maintain a connection with it.
 
 #### Architecture
 
