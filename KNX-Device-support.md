@@ -33,3 +33,9 @@ KNX do not announce the devices available in the platform. For this reason, Fuch
 In the image below this reponsibility is illustrated in the diagram below.  
 
 ![fuchsia sequence diagram](https://raw.githubusercontent.com/appsgate2015/appsgate/master/documentation/appsgate/diagram/wiki/Fuchsia-Importer.png)
+
+##### Appsgate responsibility
+
+In order to add the KNX support in Appsgate we must instantiate a device that implements the proper interfaces so the device is accessible by the upper layers.
+
+![sequence diagram for appsgate KNX support with fuchsia ](https://raw.githubusercontent.com/appsgate2015/appsgate/master/documentation/appsgate/diagram/wiki/Fuchsia-Appsgate-Importer.png)
