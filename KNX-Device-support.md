@@ -58,7 +58,7 @@ In order to check the device state, its necessary that we have as info the devic
 knx:write -id knx-bureau-spot-01 -method on
 ```
 
-#### Checking Device state
+##### Checking Device state
 
 ```
 knx:write -id knx-bureau-spot-01 -method isOn
