@@ -34,6 +34,7 @@ In the image below this reponsibility is illustrated in the diagram below.
 
 ![fuchsia role in appsgate KNX support](https://github.com/appsgate2015/appsgate/blob/master/documentation/appsgate/diagram/wiki/diagramfuchsiageneric.png)
 
+A more detailed diagram is shown below
 
 ![fuchsia sequence diagram](https://raw.githubusercontent.com/appsgate2015/appsgate/master/documentation/appsgate/diagram/wiki/Fuchsia-Importer.png)
 
