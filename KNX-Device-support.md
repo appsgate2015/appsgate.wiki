@@ -58,16 +58,12 @@ In order to check the device state, its necessary that we have as info the devic
 knx:write -id knx-bureau-spot-01 -method on
 ```
 
-##### Checking Device state
+##### Checking device state
 
 ```
 knx:write -id knx-bureau-spot-01 -method isOn
 ```
 
-
-#### Checking Device state
-
-In order to actuate on a KNX device, you have to know 
 #### Architecture
 
 ##### Fuchsia responsibility
