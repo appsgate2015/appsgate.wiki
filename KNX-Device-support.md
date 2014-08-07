@@ -28,6 +28,27 @@ At this point, as the KNX support is experimental, it is not integrated in the d
 
 Deployment files representing devices from _Domus_ are stored in the appsgate repository [here](https://github.com/appsgate2015/appsgate/tree/master/sources/appsgate-project/integrated-technologies/KNX4Appsgate/KNXSwitchAdapter/src/main/resources/domus-devices). Those files must be copied into a **Felix** folder. This folder located at _FELIX_HOME/load/import_ is created and maintained by **Fuchsia**. Once the files are deployed **Fuchsia** will obtain a connection to the device, as long as the information given in the file are correct and the device is available, **Fuchsia** will create and maintain a connection with it.
 
+#### Test
+
+It is possible to verify that the device has been created correctly by using a knx command implemented by **Fuchsia**. The commands given below should be executed in _felix console_. 
+
+#### Listing Devices
+
+You can use the command _list_ which required no parameter at all in order to know all the KNX devices that were imported by Fuchsia.
+
+```
+knx:list
+```
+
+#### Changing Device state
+
+```
+knx:write
+```
+
+#### Checking Device state
+
+In order to actuate on a KNX device, you have to know 
 #### Architecture
 
 ##### Fuchsia responsibility
