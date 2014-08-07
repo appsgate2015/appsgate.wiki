@@ -38,14 +38,32 @@ It is possible to verify that the device has been created correctly by using a k
 You can use the command _list_ which required no parameter at all in order to know all the KNX devices that were imported by Fuchsia.
 
 ```
-knx:list
+$ knx:list
+                  ._____________________________
+                  |id = knx-bureau-spot-01
+knx-bureau-spot-01|datapoint type (DPT) = SWITCH
+                  |group addr = 12/2/36
+                  |_____________________________
+
+$ 
 ```
 
-#### Changing Device state
+#### Checking Reading/Writing into the Device
+
+In order to check the device state, its necessary that we have as info the device **id** (which is can be obtained from the _list_ command) and the method, to know the method name to be invoked you can check the method name in the interface which represents the **DPT** of your fuchsia [device interface](https://github.com/ow2-chameleon/fuchsia/tree/jander/importers/knx/src/main/java/org/ow2/chameleon/fuchsia/importer/knx/device/iface).
+
+##### Changing device state
 
 ```
-knx:write
+knx:write -id knx-bureau-spot-01 -method on
 ```
+
+#### Checking Device state
+
+```
+knx:write -id knx-bureau-spot-01 -method isOn
+```
+
 
 #### Checking Device state
 
