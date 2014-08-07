@@ -12,7 +12,11 @@ KNX is a industrial large scale protocol that requires a ready to use infrastruc
 * Group address, group address of the device 
 * Data point type (DTP), the [data type](http://www.knx.org/media/docs/downloads/KNX-Standard/KNX%20Standard%20Public%20Documents/03_07_02%20Datapoint%20Types%20v1.07.00%20AS.zip) associated with the Group address, today its supported is Step (1.001) and Switch(1.007) 
 
-#### Required Bundles
+#### Installing KNX support
+
+At this point, as the KNX support is experimental, it is not integrated in the distribution generation. Thus, for the moment it is necessary that the dependencies and the KNX importer are deployed manually.
+
+##### Required Bundles
 
 * Apache Commons IO, depency library [download](http://central.maven.org/maven2/commons-io/commons-io/2.4/commons-io-2.4.jar)
 * Filebased discovery, as KNX is a static infrastructure, thus no discovery exists for those devices. In order to bypass this protocol limitation a file can be deployed to represent the discovery [download](http://repository.ow2.org/nexus/service/local/repositories/snapshots/content/org/ow2/chameleon/fuchsia/discovery/org.ow2.chameleon.fuchsia.discovery.filebased/0.0.3-SNAPSHOT/org.ow2.chameleon.fuchsia.discovery.filebased-0.0.3-20140804.093233-27.jar)
@@ -20,7 +24,7 @@ KNX is a industrial large scale protocol that requires a ready to use infrastruc
 * KNX importer, responsible for creating a proxy to access the KNX device [download](http://repository.ow2.org/nexus/service/local/repositories/snapshots/content/org/ow2/chameleon/fuchsia/importer/org.ow2.chameleon.fuchsia.importer.knx/0.0.3-SNAPSHOT/org.ow2.chameleon.fuchsia.importer.knx-0.0.3-20140804.093214-7.jar)
 * Appsgate adaptor, appsgate device instantiation [download source](https://github.com/appsgate2015/appsgate/tree/master/sources/appsgate-project/integrated-technologies/KNX4Appsgate/KNXSwitchAdapter) 
 
-#### Device deployment file
+##### Device deployment file
 
 Deployment files representing devices from _Domus_ are stored in the appsgate repository [here](https://github.com/appsgate2015/appsgate/tree/master/sources/appsgate-project/integrated-technologies/KNX4Appsgate/KNXSwitchAdapter/src/main/resources/domus-devices)
 
@@ -42,5 +46,8 @@ A more detailed diagram is shown below
 ##### Appsgate responsibility
 
 In order to add the KNX support in Appsgate we must instantiate a device that implements the proper interfaces so the device is accessible by the upper layers.
+
+![KNX support with fuchsia, high level diagram](https://github.com/appsgate2015/appsgate/blob/master/documentation/appsgate/diagram/wiki/diagramfuchsiageneric2.png)
+
 
 ![sequence diagram for appsgate KNX support with fuchsia ](https://raw.githubusercontent.com/appsgate2015/appsgate/master/documentation/appsgate/diagram/wiki/Fuchsia-Appsgate-Importer.png)
