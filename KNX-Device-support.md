@@ -32,7 +32,11 @@ KNX do not announce the devices available in the platform. For this reason, Fuch
 
 In the image below this reponsibility is illustrated in the diagram below.  
 
+![fuchsia role in appsgate KNX support](https://github.com/appsgate2015/appsgate/blob/master/documentation/appsgate/diagram/wiki/diagramfuchsiageneric.png)
+
+
 ![fuchsia sequence diagram](https://raw.githubusercontent.com/appsgate2015/appsgate/master/documentation/appsgate/diagram/wiki/Fuchsia-Importer.png)
+
 
 ##### Appsgate responsibility
 
