@@ -30,6 +30,6 @@ Deployment files representing devices from _Domus_ are stored in the appsgate re
 
 KNX do not announce the devices available in the platform. For this reason, Fuchsia is responsible for picking up files deployed in a specific directory located in **felix** and announce them in Fuchsia as devices. Those files must contain enough information to identify the KNX network and the device in which we want to connect to.
 
-In the ima52ge below this reponsibility is illustrated in the diagram below.  
+In the image below this reponsibility is illustrated in the diagram below.  
 
 ![fuchsia sequence diagram](https://raw.githubusercontent.com/appsgate2015/appsgate/master/documentation/appsgate/diagram/wiki/Fuchsia-Importer.png)
