@@ -79,7 +79,7 @@ A more detailed diagram is shown below
 ![fuchsia sequence diagram](https://raw.githubusercontent.com/appsgate2015/appsgate/master/documentation/appsgate/diagram/wiki/Fuchsia-Importer.png)
 
 
-##### Appsgate responsibility
+##### Appsgate responsability
 
 In order to add the KNX support in Appsgate we must instantiate a device that implements the proper interfaces so the device is accessible by the upper layers.
 
