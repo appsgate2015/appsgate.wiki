@@ -70,3 +70,7 @@ Create manually a link in **/usr/bin**, it is important that this link is create
 ```
 ln -s /usr/bin/nodejs /usr/bin/
 ```
+
+#### Improvements
+
+Nowadays a _initscript_ is used, but as a prospection for the future would be interesting to change it for _upstart_ script, since _upstart_ is much more flexible and controls all instances created which avoid _zombie_ processes in case of an error, besides it allosw to take actions based on events on the machine.  
