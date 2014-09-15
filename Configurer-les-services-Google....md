@@ -21,8 +21,8 @@ _client_id_ et _client_secret_ sont issus des paramètres d'une **Client ID for 
 _key_ est l'API Key issue de _Public API Access_
 
 A noter concernant les _scopes_, ce sont les autorisations que l'on demande à l'utilisateur de donner. Ils sont relatifs aux API des applications google et séparés par un espace, par exemple pour le service d'agenda (Google Calendar) :
-https://www.googleapis.com/auth/calendar.readonly Accès en lecture à l'agenda
-https://www.googleapis.com/auth/calendar Accès en écriture à l'agenda
+* https://www.googleapis.com/auth/calendar.readonly Accès en lecture à l'agenda
+* https://www.googleapis.com/auth/calendar Accès en écriture à l'agenda
 
 Il faut donc ajouter la ligne suivante :
 `scope=https://www.googleapis.com/auth/calendar.readonly https://www.googleapis.com/auth/calendar`
@@ -40,14 +40,14 @@ Notamment :
 
 ## 3. Vérifier/Editer la configuration initiale
 Si vous entrez la commande `showConfiguration`, vous dévriez avoir la sortie suivante :
-`client_secret=YYYYYYYYYYY
-key=ZZZZZZZZZZZ
-google.configuration.file = conf/google.cfg
-scope=AAAAAAA BBBBBBB CCCCCC ...
-client_id=XXXXXXXXXX
-Initial configuration properties are defined (but may be not valid)
-Configuration is not complete (missing refresh token ?)
-`
+> client_secret=YYYYYYYYYYY
+> key=ZZZZZZZZZZZ
+> google.configuration.file = conf/google.cfg
+> scope=AAAAAAA BBBBBBB CCCCCC ...
+> client_id=XXXXXXXXXX
+> Initial configuration properties are defined (but may be not valid)
+> Configuration is not complete (missing refresh token ?)
+
 
 Si vous n'avez pas la ligne Initial _configuration properties are defined (but may be not valid)_, corrigez le fichier de configuration.
 Pour charger une configuration, utiliser la commande `loadConfiguration conf/google.cfg`
@@ -83,9 +83,9 @@ Avec la commande `authDevice device_code`.
 > Expires in : 3600
 
 A partir de là, vous pouvez éditer manuellement le fichier google.cfg  et ajouter les propriétés suivantes : 
-token_type=Bearer
-refresh_token= XXXXXXXX
+> token_type=Bearer
+> refresh_token= XXXXXXXX
 
-Ou alors utiliser la commande `storeConfiguration conf/google.cfg`
+Ou alors utiliser la commande `storeConfiguration  conf/google.cfg` qui éditera le fichier pour vous.
 
 A partir de maintenant AppsGate peut utiliser les services Google.
