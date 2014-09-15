@@ -55,3 +55,7 @@ pi@raspberrypi ~ $ sudo rm -r /var/lib/mongodb/*
 `
 
 puis `sudo /etc/init.d/mongod start &`
+puis `cd ./appsgate/distributions/complete/`
+puis './apam &'
+
+Note : Il faut attendre 5 bonnes minutes pour que tout démarre bien...
