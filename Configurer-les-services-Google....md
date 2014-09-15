@@ -12,10 +12,10 @@ Aller dans le projet AppsGate -> APIs & Auth -> Credentials.
 
 Paramètres initiaux de configuration google.cfg :
 
-`client_id=XXXXXXXXXX
-client_secret=YYYYYYYYYYY
-key=ZZZZZZZZZZZ
-scope=AAAAAAA BBBBBBB CCCCCC ...`
+> client_id=XXXXXXXXXX
+> client_secret=YYYYYYYYYYY
+> key=ZZZZZZZZZZZ
+> scope=AAAAAAA BBBBBBB CCCCCC ...
 
 _client_id_ et _client_secret_ sont issus des paramètres d'une **Client ID for native application**
 _key_ est l'API Key issue de _Public API Access_
