@@ -14,12 +14,32 @@ Le serveur AppsGate n'est pas détecté par l'UPnP, je ne connais du coup pas so
 C'est en passant par l'interface de ma box orange que j'arrive à trouver l'adresse du rapsberry qui a le bon gout de se dénommer rapsberry : 192.168.1.17  Manque de bol l'adresse ne suffit pas, il me faut trouver le numéro de port qui n'est pas 80 on dirait. Ni 8080, ni 8090, ok je vais fouiller dans le wiki, section généralité j'en déduis que l'adresse doit être : http://192.168.1.17:8080/CHMI/index.html
   Sauf que non en fait... aïe là je vais vraiment être coincé.
 
-Vu avec Kouzma
+-----
+Vu avec Kouzma, AppsGate ne se lance pas automatiquement au démarrage dans la version que j'ai, il faut que je passe par SSH pour le lancer automatiquement. Login : "pi" et mot de passe : "raspberry", ça se connecte... Pour lancer ensuite AppsGate taper : ""
+
+`pi@raspberrypi ~ $ cd ./appsgate/distributions/complete/
+pi@raspberrypi ~/appsgate/distributions/complete $ ./apam
+
+____________________________
+Welcome to Apache Felix Gogo
+
+g! g! ^CMyCtrlPoint(...), force research renewal set : 240
+researchRenewal()
+researchRenewal(), Setting time stamp 1410792542881
+[ERROR] null:null : Cannot register the Factory service with the bundle context of the bundle 36 - the bundle is in the state 16
+[ERROR] null:null : Cannot register the Factory service with the bundle context of the bundle 36 - the bundle is in the state 16
+[ERROR] null:null : Cannot register the Factory service with the bundle context of the bundle 36 - the bundle is in the state 16
+[ERROR] null:null : Cannot register the Factory service with the bundle context of the bundle 36 - the bundle is in the state 16
+[ERROR] null:null : Cannot register the Factory service with the bundle context of the bundle 36 - the bundle is in the state 16
+[ERROR] null:null : Cannot register the Factory service with the bundle context of the bundle 36 - the bundle is in the state 16
+[ERROR] null:null : Cannot register the Factory service with the bundle context of the bundle 36 - the bundle is in the state 16
+^C
+pi@raspberrypi ~/appsgate/distributions/complete $
+`
 
 
 
-
-
-
+---- 
+Vu avec Kouzma, Mongo ne démarre pas non plus, je doit débrancher le Raspberry et le rebrancher, nouvel essai...
 
 
