@@ -41,5 +41,9 @@ pi@raspberrypi ~/appsgate/distributions/complete $
 
 ---- 
 Vu avec Kouzma, Mongo ne démarre pas non plus, je doit débrancher le Raspberry et le rebrancher, nouvel essai...
-
+Pour démarrer Mongo il faut être super user, mais échec au lancement 
+`pi@raspberrypi ~ $ sudo /etc/init.d/mongod start
+[FAIL] Starting database: mongodb failed!
+pi@raspberrypi ~ $
+`
 
