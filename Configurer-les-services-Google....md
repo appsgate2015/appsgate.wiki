@@ -57,8 +57,35 @@ Utilisez la commande `getDeviceAuthCode` suivi des scopes souhaités.
 Par exemple, `getDeviceAuthCode https://www.googleapis.com/auth/calendar.readonly https://www.googleapis.com/auth/calendar`
 
 Si les paramètre de configuration initiaux sont valides et que la Box accède à Internet vous obtiendrez la réponse suivante :
-`Request success, response : {"interval":5,"device_code":"4/ZOgztNRAG7yY6xV9YpQAuDMQm_Sw","verification_url":"https://www.google.com/device","user_code":"8q2pr469","expires_in":1800}`
-`Please connect to : https://www.google.com/device`
-`and enter user code : 8q2pr469`
-`When Authorization granted, use device code : 4/ZOgztNRAG7yY6xV9YpQAuDMQm_Sw to get an access code`
+> Request success, response : {"interval":5,"device_code":"XXXXXXXXX","verification_url":"https://www.google.com/device","user_code":"YYYYYY","expires_in":1800}
+> Please connect to : https://www.google.com/device
+> and enter user code : YYYYYY 
+> When Authorization granted, use device code : XXXXXXXXX to get an access code
 
+Pensez à sauvegarder le _device code_ et le _user code_, ils seront utile dans les étapes suivantes.
+A partir de cette demande, les codes obtenus sont valables pendant 30 minutes. Passé ce délai il faudra les renouveler.
+
+## 5. L'utilisateur final doit accepter que la box utilise les services concernés
+Sur n'importe quel navigateur, l'utilisateur doit :
+a. Se connecter sur SON compte google (ou sur l'un des compte appsgate) (et vérifier qu'il a bien accès aux services google concernés (par exemple l'agenda).
+b. Une fois que l'utilisateur est connecté a son compte, il doit utiliser la MEME session pour ouvrir l'url [https://www.google.com/device](https://www.google.com/device)
+c. Il doit entrer le _user code_ issu de l'étape précédente
+d. Il doit autoriser l'utilisation des services correspondants
+
+## 6. Obtenir les clefs d'accès au service
+Si l'utilisateur final a donné son autorisation, nous pouvons terminer l'authentification de la box.
+Avec la commande `authDevice device_code`.
+
+> Request success, response : {"expires_in":3600,"token_type":"Bearer","refresh_token":"XXXXXXXX","access_token":"YYYYYYYY"}
+> A new access token has been generated, type : Bearer
+> Refresh token : XXXXXXXX
+> Access token value : YYYYYYYY
+> Expires in : 3600
+
+A partir de là, vous pouvez éditer manuellement le fichier google.cfg  et ajouter les propriétés suivantes : 
+token_type=Bearer
+refresh_token= XXXXXXXX
+
+Ou alors utiliser la commande `storeConfiguration conf/google.cfg`
+
+A partir de maintenant AppsGate peut utiliser les services Google.
