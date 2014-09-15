@@ -56,9 +56,10 @@ pi@raspberrypi ~ $ sudo rm -r /var/lib/mongodb/*
 
 puis `sudo /etc/init.d/mongod start &`
 puis `cd ./appsgate/distributions/complete/`
-puis './apam &'
+puis './apam'
 r
 Note : Il faut attendre 5 bonnes minutes pour que tout démarre bien...
 
 Dans une autre session SSH, taper :
 `http-server ~/appsgate/sources/appsgate-client -p 8081`
+
