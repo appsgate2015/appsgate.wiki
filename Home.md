@@ -9,6 +9,11 @@ Trouver un moyen facile de communiquer l'adresse du serveur... là je dois lance
 
 Fournir un clavier et une souris pour les connecter au Rapsberry ???
 
+Le serveur AppsGate n'est pas détecté par l'UPnP, je ne connais du coup pas son adresse, obligé d'allumer la TV pour savoir ce qui se passe dessus... Dommage pour moi il est en mode veille du coup je ne vois rien => Obligé de le débrancher/rebrancher. Ca démarre, j'arrive à l'écran d'accueil mais sans clavier ni souris pas facile de déterminer l'adresse ni de savoir si le service est lancé.
+
+
+
+
 
 
 
