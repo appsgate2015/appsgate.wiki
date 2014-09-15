@@ -47,3 +47,11 @@ Pour démarrer Mongo il faut être super user, mais échec au lancement
 pi@raspberrypi ~ $
 `
 
+Il faut débloquer MongoDB en effaçant le répertoire /var/lib/mongodb : 
+`pi@raspberrypi ~ $ ls /var/lib/mongodb/
+ContextHistory.0  ContextHistory.ns  TraceHistory.0  TraceHistory.ns
+ContextHistory.1  mongod.lock        TraceHistory.1
+pi@raspberrypi ~ $ sudo rm -r /var/lib/mongodb/*
+`
+
+puis `sudo /etc/init.d/mongod start &`
