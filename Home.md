@@ -14,7 +14,7 @@ Le serveur AppsGate n'est pas détecté par l'UPnP, je ne connais du coup pas so
 C'est en passant par l'interface de ma box orange que j'arrive à trouver l'adresse du rapsberry qui a le bon gout de se dénommer rapsberry : 192.168.1.17  Manque de bol l'adresse ne suffit pas, il me faut trouver le numéro de port qui n'est pas 80 on dirait. Ni 8080, ni 8090, ok je vais fouiller dans le wiki, section généralité j'en déduis que l'adresse doit être : http://192.168.1.17:8080/CHMI/index.html
   Sauf que non en fait... aïe là je vais vraiment être coincé.
 
-
+Vu avec Kouzma
 
 
 
