@@ -1,6 +1,6 @@
 You have two ways of doing it if you are using raspberry pi, either by using the ready to use debian installer package, or manual installation method. 
 
-> Using Installer 
+# Using Installer 
 
 *Add a debian custom repository in the raspberry sources.list
 
@@ -9,3 +9,7 @@ You have two ways of doing it if you are using raspberry pi, either by using the
 *Update the repository cache and install the domicube
  
 **sudo apt-get update && sudo apt-get install domicube**
+
+# Manual installation
+
+TBD
