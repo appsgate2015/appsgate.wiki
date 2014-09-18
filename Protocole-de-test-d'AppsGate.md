@@ -7,7 +7,7 @@ Détecter les régressions afin de valider chaque nouvelle version importante.
 le raspberry, la box internet, le dongle wifi, le dongle EnOcean, les éléments "media" (pour services media), les différents câbles (HDMI, Ethernet)
 
 ## 2. Appairer les équipements:
-Aller sur http://194.199.23.174:8080/chmi/index.html#
+Aller sur http://..........:8080/chmi/index.html#
 ### a) Appairer les capteurs EnOcean:
 depuis l'interface d'appairage, cliquer sur la "tuile" EnOcean" puis la tuile "Toggle Pairing" -> l'état passe en ON sur la tuile à droite
 - Capteur de température: retirer le capuchon à l'arrière et appuyer 2 secondes sur le bouton
