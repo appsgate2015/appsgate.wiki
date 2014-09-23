@@ -17,10 +17,10 @@ Aller dans le projet AppsGate -> APIs & Auth -> Credentials.
 
 Paramètres initiaux de configuration google.cfg :
 
-> client_id=XXXXXXXXXX
-> client_secret=YYYYYYYYYYY
-> key=ZZZZZZZZZZZ
-> scope=AAAAAAA BBBBBBB CCCCCC ...
+    client_id=XXXXXXXXXX
+    client_secret=YYYYYYYYYYY
+    key=ZZZZZZZZZZZ
+    scope=AAAAAAA BBBBBBB CCCCCC ...
 
 _client_id_ et _client_secret_ sont issus des paramètres d'une **Client ID for native application**
 
@@ -51,13 +51,13 @@ Notamment :
 
 Si vous entrez la commande `showConfiguration`, vous dévriez avoir la sortie suivante :
 
-> client_secret=YYYYYYYYYYY
-> key=ZZZZZZZZZZZ
-> google.configuration.file = conf/google.cfg
-> scope=AAAAAAA BBBBBBB CCCCCC ...
-> client_id=XXXXXXXXXX
-> Initial configuration properties are defined (but may be not valid)
-> Configuration is not complete (missing refresh token ?)
+    client_secret=YYYYYYYYYYY
+    key=ZZZZZZZZZZZ
+    google.configuration.file = conf/google.cfg
+    scope=AAAAAAA BBBBBBB CCCCCC ...
+    client_id=XXXXXXXXXX
+    Initial configuration properties are defined (but may be not valid)
+    Configuration is not complete (missing refresh token ?)
 
 
 Si vous n'avez pas la ligne Initial _configuration properties are defined (but may be not valid)_, corrigez le fichier de configuration.
@@ -72,10 +72,11 @@ Par exemple, `getDeviceAuthCode https://www.googleapis.com/auth/calendar.readonl
 
 Si les paramètre de configuration initiaux sont valides et que la Box accède à Internet vous obtiendrez la réponse suivante :
 
-> Request success, response : {"interval":5,"device_code":"XXXXXXXXX","verification_url":"https://www.google.com/device","user_code":"YYYYYY","expires_in":1800}
-> Please connect to : https://www.google.com/device
-> and enter user code : YYYYYY 
-> When Authorization granted, use device code : XXXXXXXXX to get an access code
+    Request success, response :  
+{"interval":5,"device_code":"XXXXXXXXX","verification_url":"https://www.google.com/device","user_code":"YYYYYY","expires_in":1800}
+    Please connect to : https://www.google.com/device
+    and enter user code : YYYYYY 
+    When Authorization granted, use device code : XXXXXXXXX to get an access code
 
 Pensez à sauvegarder le _device code_ et le _user code_, ils seront utile dans les étapes suivantes.
 
@@ -98,15 +99,15 @@ Si l'utilisateur final a donné son autorisation, nous pouvons terminer l'authen
 
 Avec la commande `authDevice device_code`.
 
-> Request success, response : {"expires_in":3600,"token_type":"Bearer","refresh_token":"XXXXXXXX","access_token":"YYYYYYYY"}
-> A new access token has been generated, type : Bearer
-> Refresh token : XXXXXXXX
-> Access token value : YYYYYYYY
-> Expires in : 3600
+    Request success, response : {"expires_in":3600,"token_type":"Bearer","refresh_token":"XXXXXXXX","access_token":"YYYYYYYY"}
+    A new access token has been generated, type : Bearer
+    Refresh token : XXXXXXXX
+    Access token value : YYYYYYYY
+    Expires in : 3600
 
 A partir de là, vous pouvez éditer manuellement le fichier google.cfg  et ajouter les propriétés suivantes : 
-> token_type=Bearer
-> refresh_token= XXXXXXXX
+    token_type=Bearer
+    refresh_token= XXXXXXXX
 
 Ou alors utiliser la commande `storeConfiguration  conf/google.cfg` qui éditera le fichier pour vous.
 
