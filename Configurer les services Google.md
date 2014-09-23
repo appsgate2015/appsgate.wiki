@@ -72,8 +72,8 @@ Par exemple, `getDeviceAuthCode https://www.googleapis.com/auth/calendar.readonl
 
 Si les paramètre de configuration initiaux sont valides et que la Box accède à Internet vous obtiendrez la réponse suivante :
 
-    Request success, response :  
-{"interval":5,"device_code":"XXXXXXXXX","verification_url":"https://www.google.com/device","user_code":"YYYYYY","expires_in":1800}
+    Request success, response:
+    {"interval":5,"device_code":"XXXXXXXXX","verification_url":"https://www.google.com/device","user_code":"YYYYYY","expires_in":1800}
     Please connect to : https://www.google.com/device
     and enter user code : YYYYYY 
     When Authorization granted, use device code : XXXXXXXXX to get an access code
