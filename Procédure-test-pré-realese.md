@@ -1,4 +1,7 @@
 # Procédure de test de la pré release pour décision Go or no Go for release
+- Soit test au bureau sur mini PC
+- Soit test in situ sur Raspberry
+
 ## 0- "Charger" la version de pré release:
 
 ## 1- Tester l'apairage
