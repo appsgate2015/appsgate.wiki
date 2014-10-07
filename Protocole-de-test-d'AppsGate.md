@@ -10,14 +10,21 @@ le raspberry, la box internet, le dongle wifi, le dongle EnOcean, les éléments
 Aller sur http://..........:8080/chmi/index.html#
 ### a) Appairer les capteurs EnOcean:
 depuis l'interface d'appairage, cliquer sur la "tuile" EnOcean" puis la tuile "Toggle Pairing" -> l'état passe en ON sur la tuile à droite
-- Capteur de température: retirer le capuchon à l'arrière et appuyer 2 secondes sur le bouton
-- Capteur de contact: retirer le capuchon à l'arrière et appuyer 2 secondes sur le bouton
-- Interrupteur à carte: insérer une carte: une nouvelle tuile jaune apparaît en haut à droite -> choisir le bon type d'équipement et valider
-- Interrupteur: appuyer sur un des bouton: une nouvelle tuile jaune apparaît en haut à droite -> choisir le bon type d'équipement et valider
+
+Comme l'interface limite le nombre d'éléments appairés affichés, commencer par ceux dont l'appairage nécessite une sélection puis une validation par clic, à savoir les interrupteurs (un bouton et à carte).
+
+- Interrupteur à carte: insérer une carte: une nouvelle tuile jaune apparaît en haut à droite -> dans l'IHM d'appairage, choisir le bon type d'équipement et valider
+- Interrupteur: appuyer sur un des bouton: une nouvelle tuile jaune apparaît en haut à droite -> dans l'IHM d'appairage, choisir le bon type d'équipement et valider
+- Capteur intérieur de température: retirer le capuchon à l'arrière et appuyer 2 secondes sur le bouton-> l'équipement apparaît directement dans l'IHM de l'application AppsGate
+- Capteur intérieur de luminosité: placer 2 secondes l'aimant bleu contre le petit carré blanc en relief sur le capteur -> l'équipement apparaît directement dans l'IHM de l'application AppsGate
+- Capteur de contact: retirer le capuchon à l'arrière et appuyer 2 secondes sur le bouton -> l'équipement apparaît directement dans l'IHM de l'application AppsGate
 
 ### b) Appairer les effecteurs
-- Prise pilotable: brancher la prise puis, avec l'interface d'appairage activée (voir ci-dessus), appuyer sur le bouton de la prise (préciser où il est selon le modèle)
-- Ampoules HUE (vérifier que chaque ampoule est bien vissée sur une lampe et que la lampe est alimentée en courant): 
+- Prise pilotable: brancher la prise puis, avec l'interface d'appairage activée (voir ci-dessus), appuyer sur le bouton de la prise (préciser où il est selon le modèle) -> l'équipement apparaît directement dans l'IHM de l'application AppsGate
+- Ampoules HUE: elles s'appairent automatiquement. Cependant, vérifier que:
+    - le pont HUE est branché et en fonctionnement ON (voyants allumés)
+    - chaque ampoule est bien vissée sur une lampe
+    - chaque lampe est alimentée en courant électrique 
 
 ### c) Terminer l'appairage des équipements
 Cliquer de nouveau sur la tuile "Toggle Pairing" -> l'état indiqué à droite est à Off
