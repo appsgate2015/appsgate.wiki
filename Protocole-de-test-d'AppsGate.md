@@ -48,7 +48,7 @@ Cliquer de nouveau sur la tuile "Toggle Pairing" -> l'état indiqué à droite e
 
 ### d) Appairer les lecteurs multimédia (dont celui sur la tablette du kit): ouvrir l'application XBMC
 
-## 4. Vérifier l'apparition des services
+## 4. Vérifier l'apparition des services et pour cela, vérifier qu'on est bien sur internet!!!!!!!!!!!!!!!!!!!!
 - Service Destinataires mail favoris:
 - Service Lieux météo favoris:
 
