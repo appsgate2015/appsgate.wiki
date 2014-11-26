@@ -31,7 +31,7 @@ In order to simplify the **Appsgatebox** access, a mDNS (old Bonjour) is used in
 `sudo apt-get update ; sudo apt-get install appsgate`
 
 
-# Manual installation of **Appsgate**
+# Manual installation procedure of **Appsgate**
 
 The actual scripts used are stored in the repository [HERE](https://github.com/appsgate2015/appsgate/tree/master/distributions/felix.config.base/src/main/resources/conf/daemon)
 
