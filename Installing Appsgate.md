@@ -6,7 +6,7 @@ Their respective addresses are:
 
 * Appsgate CHMI on **http://_address_:8080/CHMI/index.html** 
 
-* Appsgate APP on **http://_address_:8181**
+* Appsgate APP on **http://_address_:8189**
 
 ## Appsgatebox naming convention
 
