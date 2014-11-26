@@ -17,6 +17,15 @@ You have two ways of doing it if you are using raspberry pi, either by using the
 * Stop domicube service `/etc/init.d/domicube stop`
 * Start domicube service `/etc/init.d/domicube start`
 
+## Troubleshooting
+
+* Case your domicube service does not start (check by using /etc/init.d/domicube status)
+** Dongle Bluetooth is not correctly installed (check with `hcitool dev`, you should see a BT device)
+* Domicube not detected, check
+** Domicube be On
+** Domicube battery is charged
+** Domicube service is **started**
+
 # Manual installation
 
 ## General
