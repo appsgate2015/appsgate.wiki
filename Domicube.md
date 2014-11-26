@@ -10,11 +10,9 @@ You have two ways of doing it if you are using raspberry pi, either by using the
  
 `sudo apt-get update ; sudo apt-get install domicube`
 
-## Checking if the service is running
+## Util
 
-```
-/etc/init.d/domicube status
-```
+* Checking if the service is running `/etc/init.d/domicube status`
 
 ## Read the internal domicube log
 
