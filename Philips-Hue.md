@@ -1,6 +1,6 @@
 Appsgate discovers PhilipsHue bridges present in the current network.
 
-Troubleshooting
+## Troubleshooting
 
 Those are some java options that might help you in case of issues in detecting your PhilipsHue bridge.
 
