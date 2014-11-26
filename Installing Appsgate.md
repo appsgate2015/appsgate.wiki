@@ -20,7 +20,18 @@ Thus, suppose we plugged the Appsgatebox named **appsgatebox02** on the network 
 
 In order to simplify the **Appsgatebox** access, a mDNS (old Bonjour) is used in order to access the **Appsgatebox**. So intead of using the IP to access it, we use a name in which the convention is 
 
-## Building **Appsgateboxes**
+# Installing appsgate 
+
+* Add a debian custom repository in the raspberry sources.list
+
+`sudo echo "deb http://dl.bintray.com/botelho/deb /" >> /etc/apt/sources.list`
+
+* Update the repository cache and install the domicube
+ 
+`sudo apt-get update ; sudo apt-get install domicube`
+
+
+# Manual installation of **Appsgate**
 
 The actual scripts used are stored in the repository [HERE](https://github.com/appsgate2015/appsgate/tree/master/distributions/felix.config.base/src/main/resources/conf/daemon)
 
