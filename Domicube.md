@@ -8,7 +8,7 @@ You have two ways of doing it if you are using raspberry pi, either by using the
 
 * Update the repository cache and install the domicube
  
-`sudo apt-get update && sudo apt-get install -y --assume-yes domicube`
+`sudo apt-get update ; sudo apt-get install domicube`
 
 # Manual installation
 
