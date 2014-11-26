@@ -28,7 +28,7 @@ In order to simplify the **Appsgatebox** access, a mDNS (old Bonjour) is used in
 
 * Update the repository cache and install the domicube
  
-`sudo apt-get update ; sudo apt-get install domicube`
+`sudo apt-get update ; sudo apt-get install appsgate`
 
 
 # Manual installation of **Appsgate**
