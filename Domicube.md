@@ -13,24 +13,10 @@ You have two ways of doing it if you are using raspberry pi, either by using the
 ## Util
 
 * Checking if the service is running `/etc/init.d/domicube status`
+* Read the internal domicube log `tail -f /var/log/domicube.log`
+* Stop domicube service `/etc/init.d/domicube stop`
+* Start domicube service `/etc/init.d/domicube start`
 
-## Read the internal domicube log
-
-```
-tail -f /var/log/domicube.log
-```
-
-## Stop domicube service
-
-```
-/etc/init.d/domicube stop
-```
-
-## Start domicube service
-
-```
-/etc/init.d/domicube start
-```
 # Manual installation
 
 ## General
