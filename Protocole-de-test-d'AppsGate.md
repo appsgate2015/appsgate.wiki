@@ -33,6 +33,7 @@ Comme l'interface limite le nombre d'éléments appairés affichés, commencer p
 - Interrupteur à carte: insérer une carte: une nouvelle tuile jaune apparaît en haut à droite -> dans l'IHM d'appairage, choisir le bon type d'équipement et valider
 - Interrupteur: appuyer sur un des bouton: une nouvelle tuile jaune apparaît en haut à droite -> dans l'IHM d'appairage, choisir le bon type d'équipement et valider
 - Capteur intérieur de température: retirer le capuchon à l'arrière et appuyer 2 secondes sur le bouton-> l'équipement apparaît directement dans l'IHM de l'application AppsGate
+- Capteur extérieur de luminosité et de température: placer 2 secondes l'aimant bleu contre le petit carré noir sur la face supérieure du capteur -> l'équipement apparaît directement dans l'IHM de l'application AppsGate
 - Capteur intérieur de luminosité: placer 2 secondes l'aimant bleu contre le petit carré blanc en relief sur le capteur -> l'équipement apparaît directement dans l'IHM de l'application AppsGate
 - Capteur de contact: retirer le capuchon à l'arrière et appuyer 2 secondes sur le bouton -> l'équipement apparaît directement dans l'IHM de l'application AppsGate
 
