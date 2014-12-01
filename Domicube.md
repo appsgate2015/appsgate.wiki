@@ -1,4 +1,4 @@
-You have two ways of doing it if you are using raspberry pi, either by using the ready to use debian installer package, or manual installation method. 
+You have two ways of doing it, using the installer (which is available for debian/ubuntu/raspiberryPi) or manual installation method. 
 
 # Using Installer 
 
