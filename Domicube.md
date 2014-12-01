@@ -19,12 +19,12 @@ You have two ways of doing it if you are using raspberry pi, either by using the
 
 ## Troubleshooting
 
-* Dongle Bluetooth is not correctly installed (check with `hcitool dev`, you should see a BT device), if not:
+* bluetooth is not correctly installed (check with `hcitool dev`, you should see a BT device), if not:
  * Install ``rfkill`` (``apt-get install rfkill``) and unlock bluetooth devices (``rfkill unblock bluetooth``) 
 * Restart the domicube service (``/etc/init.d/domicube stop; /etc/init.d/domicube start``)
 * Change the Domicube battery
 * IPv4 was assigned to your network adapter(using ``ifconfig``)
-  * If not add the text below into ``/etc/sysctl.conf`` and restart the machine
+ * If not add the text below into ``/etc/sysctl.conf`` and restart the machine
 ```
 net.ipv6.conf.all.disable_ipv6 = 1
 net.ipv6.conf.default.disable_ipv6 = 1
