@@ -1,0 +1,16 @@
+- Dans le menu System de l'application
+     - Cocher pour avoir upnp (détails JR)
+     - Dans le sous menu Video: cocher Update library on startup
+     - Dans le sous menu Music: cocher Update library on startup
+- Dans le menu Videos de l'application -> faire le lien du dossier video de la tablette avec l'application
+     - Cliquer dans Files
+     - Cliquer sur Add Videos...
+     - Cliquer sur Browse puis Root filesystem puis sdcard puis Video -> valider
+- Dans le menu Music de l'application -> faire le lien du dossier music et AsusSoundRecorder de la tablette avec l'application
+     - Cliquer sur Add Music...
+     - Cliquer sur Browse puis Root filesystem puis sdcard puis Music -> valider
+     - Faire un clic long sur Music et cliquer sur Scan item to library
+     - Cliquer sur Add Music...
+     - Cliquer sur Browse puis Root filesystem puis sdcard puis AsusSoundRecorder -> valider
+- Quitter puis relancer l'application
+- N'oubliez pas de vérifier que la tablette est sur le bon réseau
