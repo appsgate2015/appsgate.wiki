@@ -84,13 +84,12 @@ ln -s /usr/bin/nodejs /usr/bin/
 
 ###### Enable LocalAudioPlayer
 
-editer le fichier/etc/group
-et ajouter l'utilisateur appsgate au groupe dialout
+Edit file **/etc/group** to add appsgate user to dialout group
 ```javascript
 dialout:x:20:appsgate
 ```
 
-replace /etc/init.d/appsgate with the following:
+replace file **/etc/init.d/appsgate** with the following:
 
 ```javascript
 #! /bin/bash
