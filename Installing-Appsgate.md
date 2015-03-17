@@ -81,4 +81,79 @@ Create manually a link in **/usr/bin**, it is important that this link is create
 ```
 ln -s /usr/bin/nodejs /usr/bin/
 ```
-  
+
+###### Enable LocalAudioPlayer
+
+editer le fichier/etc/group
+et ajouter l'utilisateur appsgate au groupe dialout
+```javascript
+dialout:x:20:appsgate
+```
+
+replace /etc/init.d/appsgate with the following:
+
+```javascript
+#! /bin/bash
+### BEGIN INIT INFO
+# Provides:          appsgate
+# Required-Start:    $syslog $mongodb $local_fs
+# Required-Stop:    
+# Default-Start:     2 3 4 5
+# Default-Stop:      0 1 6
+# Short-Description: Appsgate server (by Jander Nascimento)
+### END INIT INFO
+
+. /lib/lsb/init-functions
+
+# Some things that run always
+export JAVA_HOME=/opt/jre
+export APPSGATE_SERVER=/opt/appsgate/server
+export PATH=$JAVA_HOME/bin:$PATH
+export PIDFILE=/var/run/appsgate.pid
+export LOGFILE=/var/log/appsgate.log
+export APPSGATE_USER=appsgate
+
+function startAppsgate() {
+	echo "Starting appsgate"
+	chown -R $APPSGATE_USER $APPSGATE_SERVER
+	cd $APPSGATE_SERVER
+	/sbin/start-stop-daemon --start --chuid $APPSGATE_USER --background --no-close --make-pidfile --chdir $APPSGATE_SERVER --pidfile $PIDFILE --exec $JAVA_HOME/bin/java -- -Djava.library.path=/opt/jni-appsgate/ -Dlogback.configurationFile=$APPSGATE_
+SERVER/conf/logback.xml -jar bin/felix.jar < /dev/null > $LOGFILE 2>&1
+}
+
+function stopAppsgate() {
+    echo "Stopping appsgate"
+    /sbin/start-stop-daemon --stop --retry=TERM/30/KILL/5 --pidfile $PIDFILE
+}
+
+
+# Carry out specific functions when asked to by the system
+case "$1" in
+  start)
+    startAppsgate;
+    ;;
+  stop)
+    stopAppsgate;
+    ;;
+  status)
+    /sbin/start-stop-daemon --status --pidfile $PIDFILE
+    STATS="$?" 
+    if [ -f $PIDFILE -a $STATS -eq 0 ]; then 
+        echo "* appsgate is running";
+    else
+        echo "* appsgate is stopped";
+    fi
+    ;;
+  restart)
+    echo "Restarting appsgate..";
+    stopAppsgate;
+    startAppsgate;
+    ;;
+  *)
+    echo "Usage: /etc/init.d/appsgate {start|status|stop}"
+    exit 1
+    ;;
+esac
+
+exit 0
+ ```
