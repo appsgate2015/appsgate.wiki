@@ -156,3 +156,7 @@ esac
 
 exit 0
  ```
+
+###### Domicube service does nothing
+
+Remove init configuration file  **/etc/init/domicube.conf**
