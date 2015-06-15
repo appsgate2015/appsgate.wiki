@@ -1,12 +1,12 @@
 Tested against Ubuntu 14.10 Utopic Unicorn (64bits)
 
-# Install the distribution:
+## Install the distribution:
 * Installation through a USB key
 * Remember to check "Install Third Party plugins" (used for playing MP3 files)
 * Specify "appsgate" as main user (with sudoers privilege) 
 * Warning with some computers using UEFI boot, it won't boot until setting manually /boot/uefi partition, see http://doc.ubuntu-fr.org/uefi
 
-# Configure the distribution
+## Configure the distribution
 * Installing SSH server
 > sudo apt-get install openssh-server
 
@@ -24,11 +24,11 @@ deb http://dl.bintray.com/botelho/deb /
 * Update the repository cache
 > sudo apt-get update
 
-* install Appsgate
-> sudo apt-get install appsgate
+## install Appsgate
+> sudo apt-get install appsgate 
 (you may have to configure the script /etc/init.d/appsgate if your main user is not appsgate)
 
-* install Domicube
+## install Domicube
 > sudo apt-get install domicube
 
 
