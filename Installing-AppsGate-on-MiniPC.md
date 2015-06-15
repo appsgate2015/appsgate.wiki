@@ -25,19 +25,11 @@ deb http://dl.bintray.com/botelho/deb /
 > sudo apt-get update
 
 ## install Appsgate
-> sudo apt-get install appsgate 
+> sudo apt-get install appsgate
+
 (you may have to configure the script /etc/init.d/appsgate if your main user is not appsgate)
 
 ## install Domicube
 > sudo apt-get install domicube
 
-
-
-* To enable 
-
-
-## Reminder List
-Remove /etc/init.d/conf/domicube.conf
-
-## Reminder List
-Install open-ssh server
+see [Installing Domicube](https://github.com/appsgate2015/appsgate/wiki/Domicube) for troubleshooting
