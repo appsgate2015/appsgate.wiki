@@ -32,8 +32,10 @@ net.ipv6.conf.lo.disable_ipv6 = 1
 ```
 * Init script /etc/init.d/domicube does not work properly:
  * Seems that ```/lib/lsb/init-functions``` take precedence of start and stop commands, just add the corresponding line in comment
+```
 #. /lib/lsb/init-functions
- 
+```
+
 
 
 # Manual installation
