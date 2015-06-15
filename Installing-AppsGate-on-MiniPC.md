@@ -1,16 +1,31 @@
-(Work in progress)
-
-# Distribution:
 Tested against Ubuntu 14.10 Utopic Unicorn (64bits)
+
+# Install the distribution:
 * Installation through a USB key
 * Remember to check "Install Third Party plugins" (used for playing MP3 files)
 * Specify "appsgate" as main user (with sudoers privilege) 
+* Warning with some computers using UEFI boot, it won't boot until setting manually /boot/uefi partition, see http://doc.ubuntu-fr.org/uefi
+
+# Configure the distribution
+* Installing SSH server
+> sudo apt-get install openssh-server
 
 * To enable EnOcean USB dongle
-Edit ```/etc/groups```file, adding appsgate to the dialout group declaration with the following:
+Edit ```/etc/groups```file, adding appsgate (or your main user) to the dialout group declaration with the following:
 ````
 dialout:x:20:appsgate 
 ````
+
+* Add a debian custom repository in the raspberry sources.list
+
+`sudo echo "deb http://dl.bintray.com/botelho/deb /" >> /etc/apt/sources.list`
+
+* Update the repository cache and install the domicube
+ 
+`sudo apt-get update ; sudo apt-get install appsgate domicube`
+
+
+
 
 * To enable 
 
