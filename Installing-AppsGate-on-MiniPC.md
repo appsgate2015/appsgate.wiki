@@ -16,14 +16,19 @@ Edit ```/etc/groups```file, adding appsgate (or your main user) to the dialout g
 dialout:x:20:appsgate 
 ````
 
-* Add a debian custom repository in the raspberry sources.list
+* Add the custom debian repository to /etc/apt/sources.list
+````
+deb http://dl.bintray.com/botelho/deb /
+````
 
-`sudo echo "deb http://dl.bintray.com/botelho/deb /" >> /etc/apt/sources.list`
+* Update the repository cache
+`sudo apt-get update`
 
-* Update the repository cache and install the domicube
- 
-`sudo apt-get update ; sudo apt-get install appsgate domicube`
+* install Appsgate
+`sudo apt-get install appsgate`
 
+* install Domicube
+`sudo apt-get install domicube`
 
 
 
