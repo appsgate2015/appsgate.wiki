@@ -24,12 +24,12 @@ deb http://dl.bintray.com/botelho/deb /
 * Update the repository cache
 > sudo apt-get update
 
-## install Appsgate
+## Install Appsgate release
 > sudo apt-get install appsgate
 
 (you may have to configure the script /etc/init.d/appsgate if your main user is not appsgate)
 
-## install Domicube
+## Install Domicube release
 > sudo apt-get install domicube
 
 see [Installing Domicube](https://github.com/appsgate2015/appsgate/wiki/Domicube) for troubleshooting
